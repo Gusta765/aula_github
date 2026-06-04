@@ -2,7 +2,8 @@ import random
 
 display_messages = [
     'seja feliz',
-    'fiquei tranquilo, tudo acaba bem'
+    'fiquei tranquilo, tudo acaba bem',
+    'ola mundo!'
 ]
 
 while True:
