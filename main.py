@@ -1,10 +1,5 @@
 import random
-
-display_messages = [
-    'seja feliz',
-    'fiquei tranquilo, tudo acaba bem',
-    'ola mundo!'
-]
+from .messages import display_messages
 
 while True:
     resposta = input("Deseja receber um conselho? S/N: ")
